@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shashidhar Goud - Full-Stack Developer & Computer Science Student. Skilled in C, C++, Java, Python, Web Development, and Android. Building innovative solutions.">
+    <meta name="keywords" content="Shashidhar Goud, Full-Stack Developer, Web Developer, Android Developer, Portfolio, Computer Science">
+    <meta name="author" content="Shashidhar Goud">
+    <title>Shashidhar Goud | Full-Stack Developer</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- Loading Screen -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader">
+            <div class="loader-inner">
+                <div class="loader-circle"></div>
+                <div class="loader-circle"></div>
+                <div class="loader-circle"></div>
+            </div>
+            <div class="loader-text">Loading...</div>
+        </div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#home" class="logo">
+                    <span class="logo-bracket">&lt;</span>Shashidhar<span class="logo-bracket">/&gt;</span>
+                </a>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up">
+                <div class="hero-text">
+                    <p class="hero-greeting">Hi, I'm</p>
+                    <h1 class="hero-name">Shashidhar Goud</h1>
+                    <div class="hero-role">
+                        <span class="typed-text" id="typed"></span>
+                    </div>
+                    <p class="hero-description">
+                        Passionate about creating elegant solutions to complex problems through code. 
+                        Building the future, one line at a time.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                        <!-- <a href="resume.pdf" download class="btn btn-secondary">
+                            <i class="fas fa-download"></i> Download Resume
+                        </a> -->
+                    </div>
+                </div>
+                <div class="hero-image" data-aos="fade-left" data-aos-delay="200">
+                    <div class="image-wrapper">
+                        <img src="profile.jpeg" alt="Shashidhar Goud - Developer">
+                        <div class="image-border"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-number">01.</span> About Me
+            </h2>
+            <div class="about-content" data-aos="fade-up" data-aos-delay="100">
+                <div class="about-text">
+                    <p>
+                        I'm a Computer Science student and passionate developer dedicated to crafting innovative software solutions. 
+                        Currently pursuing my degree while actively building projects that solve real-world problems and enhance user experiences.
+                    </p>
+                    <p>
+                        With expertise spanning multiple programming languages and technologies, I specialize in full-stack web development 
+                        and mobile application development. My approach combines strong algorithmic thinking with modern development practices 
+                        to create scalable, efficient, and user-friendly applications.
+                    </p>
+                    <p>
+                        Beyond coding, I'm constantly learning new technologies, contributing to open-source projects, and participating in 
+                        coding competitions. I believe in continuous growth and staying updated with the latest industry trends to deliver 
+                        cutting-edge solutions.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4>Education</h4>
+                                <p>Computer Science Student</p>
+                                <small>Expected Graduation: 2026</small>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-code"></i>
+                            <div>
+                                <h4>Specialization</h4>
+                                <p>Full-Stack & Mobile Development</p>
+                                <small>Web & Android Applications</small>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-lightbulb"></i>
+                            <div>
+                                <h4>Passion</h4>
+                                <p>Problem Solving & Innovation</p>
+                                <small>Algorithmic Thinking</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="stat-number" data-target="10">0</div>
+                    <p class="stat-label">Projects Completed</p>
+                </div>
+                
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="stat-number" data-target="7">0</div>
+                    <p class="stat-label">Technologies Mastered</p>
+                </div>
+                
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <div class="stat-number" data-target="500">0</div>
+                    <p class="stat-label">GitHub Contributions</p>
+                </div>
+                
+                <div class="stat-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="stat-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="stat-number" data-target="5">0</div>
+                    <p class="stat-label">Coding Achievements</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-number">02.</span> Skills & Technologies
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-icon c-icon">
+                        <i class="fas fa-c"></i>
+                    </div>
+                    <h3>C</h3>
+                    <p>System programming, data structures, and algorithmic problem solving</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" style="width: 85%"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="skill-icon cpp-icon">
+                        <i class="fab fa-cuttlefish"></i>
+                    </div>
+                    <h3>C++</h3>
+                    <p>Object-oriented programming, STL, and competitive programming expertise</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" style="width: 82%"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-icon java-icon">
+                        <i class="fab fa-java"></i>
+                    </div>
+                    <h3>Java</h3>
+                    <p>Object-oriented programming, design patterns, and enterprise application development</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" style="width: 80%"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="skill-icon python-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                    <p>Scripting, automation, data analysis, and backend development with modern frameworks</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" style="width: 78%"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-card web-tech-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="skill-icons-group">
+                        <i class="fab fa-html5"></i>
+                        <i class="fab fa-css3-alt"></i>
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Full-stack web development with HTML5, CSS3, and modern JavaScript - building responsive, interactive, and dynamic web applications</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" style="width: 85%"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-card" data-aos="fade-up" data-aos-delay="350">
+                    <div class="skill-icon android-icon">
+                        <i class="fab fa-android"></i>
+                    </div>
+                    <h3>Android Studio</h3>
+                    <p>Mobile app development with Android SDK, building native applications with modern design patterns and user experiences</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" style="width: 75%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications" id="certifications">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-number">04.</span> Certifications & Achievements
+            </h2>
+            <div class="certifications-grid">
+                
+                <div class="cert-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="cert-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p class="cert-issuer">Online Platform</p>
+                    <p class="cert-description">Completed comprehensive web development course covering HTML, CSS, JavaScript, and responsive design.</p>
+                    <span class="cert-date">2024</span>
+                </div>
+                
+                <div class="cert-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="cert-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Programming Languages</h3>
+                    <p class="cert-issuer">Certification Program</p>
+                    <p class="cert-description">Mastered multiple programming languages including C, C++, Java, and Python with practical projects.</p>
+                    <span class="cert-date">2024</span>
+                </div>
+                
+                <div class="cert-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="cert-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Coding Competition</h3>
+                    <p class="cert-issuer">Hackathon/Contest</p>
+                    <p class="cert-description">Participated in coding competitions and hackathons, demonstrating problem-solving skills.</p>
+                    <span class="cert-date">2023-2024</span>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-number">05.</span> Featured Projects
+            </h2>
+            <div class="projects-grid">
+                
+                <!-- Project 1 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" target="_blank" rel="noopener">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" class="project-link" target="_blank" rel="noopener">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Full-Stack Development</span>
+                        <h3>LearnLoop</h3>
+                        <p>
+                            An AI-powered learning platform that personalizes educational content based on user behavior 
+                            and learning patterns. Features adaptive quizzing, progress tracking, and intelligent content 
+                            recommendations to enhance the learning experience.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-pill">HTML</span>
+                            <span class="tech-pill">CSS</span>
+                            <span class="tech-pill">JavaScript</span>
+                            <span class="tech-pill">API Integration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" target="_blank" rel="noopener">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" class="project-link" target="_blank" rel="noopener">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Web Development</span>
+                        <h3>College Website</h3>
+                        <p>
+                            A modern, responsive college website featuring dynamic content management, event calendars, 
+                            student portals, and faculty directories. Designed with user experience in mind to provide 
+                            easy navigation and access to important academic resources and announcements.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-pill">HTML</span>
+                            <span class="tech-pill">CSS</span>
+                            <span class="tech-pill">JavaScript</span>
+                            <span class="tech-pill">Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" target="_blank" rel="noopener">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" class="project-link" target="_blank" rel="noopener">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-tag">Algorithm Implementation</span>
+                        <h3>Algorithm Visualizer</h3>
+                        <p>
+                            An interactive tool for visualizing sorting and searching algorithms in real-time. 
+                            Helps students and developers understand algorithm complexity through animated step-by-step 
+                            execution, with customizable speed and input sizes for comprehensive learning.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-pill">JavaScript</span>
+                            <span class="tech-pill">CSS Animations</span>
+                            <span class="tech-pill">Data Structures</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-number">06.</span> Get In Touch
+            </h2>
+            <div class="contact-content" data-aos="fade-up" data-aos-delay="100">
+                <div class="contact-text">
+                    <p>
+                        I'm currently looking for new opportunities and exciting projects to work on. 
+                        Whether you have a question, want to collaborate, or just want to say hi, 
+                        feel free to reach out. I'll do my best to get back to you!
+                    </p>
+                </div>
+                <div class="contact-links">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shashi.goud006@gmail.com" target="_blank" rel="noopener" class="contact-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>shashi.goud006@gmail.com</p>
+                    </a>
+                    
+                    <a href="https://github.com/CHITHARLASHASHIDHARGOUD" target="_blank" rel="noopener" class="contact-card" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>@CHITHARLASHASHIDHARGOUD</p>
+                    </a>
+                    
+                    <a href="https://www.linkedin.com/in/shashidhar-goud-273430378" target="_blank" rel="noopener" class="contact-card" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p>/in/shashidhar-goud</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Portfolio. Designed & Built by Shashidhar</p>
+                <div class="social-links">
+                    <a href="https://github.com/CHITHARLASHASHIDHARGOUD" target="_blank" rel="noopener">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/shashidhar-goud-273430378" target="_blank" rel="noopener">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shashi.goud006@gmail.com" target="_blank" rel="noopener">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="script.js"></script>
+</body>
+</html>
